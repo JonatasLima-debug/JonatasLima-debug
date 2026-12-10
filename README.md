@@ -67,8 +67,8 @@ Análise em Python/Pandas dos dados hidrológicos de reservatórios do Operador 
 
 ## Estatísticas do GitHub
 
-![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=JonatasLima-debug&show_icons=true&theme=default)
-![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=JonatasLima-debug&layout=compact&theme=default)
+![Perfil no GitHub](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JonatasLima-debug&theme=github_dark)
+![Linguagens mais usadas](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=JonatasLima-debug&theme=github_dark)
 
 ---
 
