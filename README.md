@@ -52,10 +52,7 @@ Estudante de Ciência da Computação na UFCAT, apaixonado por dados e aprendiza
 
 ---
 
-## 🚀 Projetos em destaque
-
-[![diabetes-ml](https://github-readme-stats.vercel.app/api/pin/?username=JonatasLima-debug&repo=diabetes-ml&theme=dark)](https://github.com/JonatasLima-debug/diabetes-ml)
-[![ONS-Hidrologia](https://github-readme-stats.vercel.app/api/pin/?username=JonatasLima-debug&repo=ONS-Hidrologia&theme=dark)](https://github.com/JonatasLima-debug/ONS-Hidrologia)
+## Projetos em destaque
 
 ### [Previsão de Diabetes com Machine Learning](https://github.com/JonatasLima-debug/diabetes-ml) ✅ Concluído
 
@@ -71,10 +68,7 @@ Análise em Python/Pandas dos dados hidrológicos de reservatórios do Operador 
 
 ---
 
-## 📊 Estatísticas do GitHub
-
-![Estatísticas](https://github-readme-stats.vercel.app/api?username=JonatasLima-debug&show_icons=true&theme=dark&count_private=true)
-![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=JonatasLima-debug&layout=compact&theme=dark)
+## Estatísticas do GitHub
 
 ![Perfil no GitHub](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JonatasLima-debug&theme=github_dark)
 
