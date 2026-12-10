@@ -10,6 +10,8 @@ Estudante de Ciência da Computação apaixonado por dados e aprendizado de máq
 - Focado em **Machine Learning** e **Análise de Dados**
 - Buscando minha primeira oportunidade como **Data Scientist** ou **Data Analyst**
 - Atualmente desenvolvendo projetos com Python, scikit-learn e Power BI
+- 💼 Estagiário de Suporte de TI na Serra do Facão Energia (SEFAC) desde mar/2026
+- 🎯 Buscando vaga júnior em Dados
 
 ---
 
@@ -28,32 +30,45 @@ Estudante de Ciência da Computação apaixonado por dados e aprendizado de máq
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
+![Jupyter Notebook](https://img.shields.io/badge/Jupyter-F37726?style=for-the-badge&logo=jupyter&logoColor=white)
 
 **Visualização e banco de dados**
 
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+
+**Ferramentas**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
 
 ---
 
-## Projetos em destaque
+## Projetos
 
-### Previsão de Diabetes com Machine Learning
+| Projeto | Descrição | Status |
+|---|---|---|
+| [diabetes-ml](https://github.com/JonatasLima-debug/diabetes-ml) | Pipeline completo de ML para classificação de risco de diabetes | ✅ Concluído |
+| [ONS-Hidrologia](https://github.com/JonatasLima-debug/ONS-Hidrologia) | Análise dos dados hidrológicos de reservatórios do ONS | 🚧 Em desenvolvimento |
+
+### [Previsão de Diabetes com Machine Learning](https://github.com/JonatasLima-debug/diabetes-ml) ✅ Concluído
 Pipeline completo de ML para classificação de risco de diabetes utilizando o dataset Pima Indians Diabetes. Inclui pré-processamento, comparação de 6 algoritmos, ajuste fino com GridSearchCV e dashboard interativo no Power BI integrado com o modelo via script Python.
 
 **Tecnologias:** Python · scikit-learn · SMOTE · Random Forest · Power BI
 
-### Análise Hidrológica com dados do ONS 🚧 Em desenvolvimento
+### [Análise Hidrológica com dados do ONS](https://github.com/JonatasLima-debug/ONS-Hidrologia) 🚧 Em desenvolvimento
 Análise em Python/Pandas dos dados hidrológicos de reservatórios do Operador Nacional do Sistema Elétrico (ONS). São 63.877 registros de 175 reservatórios em 2025, com validação da fonte por SHA-256, limpeza e preparação dos dados em notebooks Jupyter.
 
 **Tecnologias:** Python · Pandas · NumPy · Jupyter
 
 ---
 
-## Projetos
+## Estatísticas do GitHub
 
-- [diabetes-ml](https://github.com/JonatasLima-debug/diabetes-ml) — Previsão de Diabetes com Machine Learning
-- [ONS-Hidrologia](https://github.com/JonatasLima-debug/ONS-Hidrologia) — Análise Hidrológica com dados do ONS 🚧 Em desenvolvimento
+![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=JonatasLima-debug&show_icons=true&theme=default)
+![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=JonatasLima-debug&layout=compact&theme=default)
 
 ---
 
