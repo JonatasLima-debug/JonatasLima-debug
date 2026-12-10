@@ -43,12 +43,17 @@ Pipeline completo de ML para classificação de risco de diabetes utilizando o d
 
 **Tecnologias:** Python · scikit-learn · SMOTE · Random Forest · Power BI
 
+### Análise Hidrológica com dados do ONS 🚧 Em desenvolvimento
+Análise em Python/Pandas dos dados hidrológicos de reservatórios do Operador Nacional do Sistema Elétrico (ONS). São 63.877 registros de 175 reservatórios em 2025, com validação da fonte por SHA-256, limpeza e preparação dos dados em notebooks Jupyter.
+
+**Tecnologias:** Python · Pandas · NumPy · Jupyter
+
 ---
 
 ## Projetos
 
-(https://github.com/JonatasLima-debug/diabetes-ml.git)
-
+- [diabetes-ml](https://github.com/JonatasLima-debug/diabetes-ml) — Previsão de Diabetes com Machine Learning
+- [ONS-Hidrologia](https://github.com/JonatasLima-debug/ONS-Hidrologia) — Análise Hidrológica com dados do ONS 🚧 Em desenvolvimento
 
 ---
 
