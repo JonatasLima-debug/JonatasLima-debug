@@ -7,6 +7,7 @@ Estudante de Ciência da Computação na UFCAT, apaixonado por dados e aprendiza
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jonatas-oliveira-b738053aa)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jl04278512@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JonatasLima-debug)
+[![Site Portfólio](https://img.shields.io/badge/Site_Portfólio-58A6FF?style=for-the-badge&logo=githubpages&logoColor=white)](https://muse.ai/s/site-portfolio-ixx6xlxhxjxmxg3co/zNYkwsFNIr6gcw4NFQnBAC5PpDRJyPEgk5txttRJyO8)
 
 ---
 
@@ -78,3 +79,4 @@ Análise em Python/Pandas dos dados hidrológicos de reservatórios do Operador 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jonatas-oliveira-b738053aa)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jl04278512@gmail.com)
+[![Site Portfólio](https://img.shields.io/badge/Site_Portfólio-58A6FF?style=for-the-badge&logo=githubpages&logoColor=white)](https://muse.ai/s/site-portfolio-ixx6xlxhxjxmxg3co/zNYkwsFNIr6gcw4NFQnBAC5PpDRJyPEgk5txttRJyO8)
